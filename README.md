@@ -24,13 +24,16 @@ Check out the live deployed application on Vercel:
 ## Screenshots
 
 ### 1. Login Page
-<img width="476" height="263" alt="image" src="https://github.com/user-attachments/assets/cdca426f-bded-4635-aa8f-1782f049aeeb" />
+<img width="805" height="530" alt="image" src="https://github.com/user-attachments/assets/956ce007-e652-4915-8a2f-95fedf3d9e70" />
+
 
 ### 2. Sign Up Page
-<img width="778" height="452" alt="image" src="https://github.com/user-attachments/assets/e6b0c612-b209-4fe8-bcff-8219f4c02055" />
+<img width="776" height="1036" alt="image" src="https://github.com/user-attachments/assets/74ed7209-6376-42cd-9203-516fbbbbd4a3" />
+
 
 ### 3. Home Page
-<img width="679" height="444" alt="image" src="https://github.com/user-attachments/assets/eadeea1c-df62-4f09-b292-148876f617c6" />
+<img width="679" height="444" alt="image" src="https://github.com/user-attachments/assets/1bea4afc-33c4-46e6-ada8-f8d34b751792" />
+
 
 ## How to Run Locally
 
