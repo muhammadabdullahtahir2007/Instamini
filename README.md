@@ -5,7 +5,7 @@
 
 ## Live Demo
 Check out the live deployed application on Vercel:  
-**[Instamini Live](https://aapki-app.vercel.app)**
+**[Instamini Live](https://instamini-live.vercel.app/)**
 
 ## Key Features
 - **User Authentication:** Secure account registration (Sign Up) and Login system.
