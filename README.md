@@ -51,3 +51,21 @@ Check out the live deployed application on Vercel:
 
 5. Open your browser and visit:
    `http://127.0.0.1:5000`
+
+## What I Learned
+Building **Instamini** was a great hands-on experience that helped me move from classroom concepts to a live web application. Along the way, I learned:
+- How to connect a **Python (Flask)** backend with an **SQLite** database for user authentication and data storage.
+- How to structure and style clean, responsive pages using **HTML & CSS**.
+- The fundamentals of version control with **Git & GitHub** while collaborating in a team.
+- How to deploy a full-stack application online using **Vercel**.
+
+## Team Members
+- **M. Abdullah Tahir**
+- **Jannat Fatima Shahzad**
+- **Fuzail Farhan Raj**
+- **Ijtiba Azam Siddiqui**
+
+## What's Next?
+> *"This is just the beginning!"*
+
+Instamini is a small start for me, and I'm excited to keep learning, improving my skills, and building much bigger projects in the future. Stay tuned!
